@@ -1,0 +1,4 @@
+Static Analysis Example Output:
+
+[Warning] Possible SQL Injection at insecure_login()
+[Info] Function secure_login() is safe (uses parameterized queries).
